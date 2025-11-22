@@ -1,7 +1,5 @@
 **Voidcast** is a programmable **blackhole proxy and honeypot toolkit** that lets developers, security engineers, and network explorers **simulate, sink, replay, or redirect traffic** — all while staying invisible.
 
-> "Send it into the void — and listen to what screams back."
-
 ###  Core Idea
 
 **Voidcast** is a programmable, modular **traffic sink and deception layer**. Imagine it as a black box that sits on a network or local machine, **listening to incoming connections** — and then deciding what to do with them:
