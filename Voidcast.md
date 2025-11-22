@@ -1,8 +1,8 @@
-**Voidcast** is a programmable **blackhole proxy and honeypot toolkit** that lets developers, security engineers, and network explorers **simulate, sink, replay, or redirect traffic** — all while staying invisible.
+**Voidcast** is a programmable **blackhole proxy and honeypot toolkit** that lets developers, security engineers, and network explorers **simulate, sink, replay, or redirect traffic** all while staying invisible.
 
 ###  Core Idea
 
-**Voidcast** is a programmable, modular **traffic sink and deception layer**. Imagine it as a black box that sits on a network or local machine, **listening to incoming connections** — and then deciding what to do with them:
+**Voidcast** is a programmable, modular **traffic sink and deception layer**. Imagine it as a black box that sits on a network or local machine, **listening to incoming connections** and then deciding what to do with them:
 
 ### 1. **Sink Mode (Black hole)**
 
@@ -45,12 +45,12 @@
 
 | Feature | Description |
 | --- | --- |
-| **Blackhole Sink** | Drop traffic silently at the socket or layer-7 level — optionally log metadata for post-mortem |
+| **Blackhole Sink** | Drop traffic silently at the socket or layer-7 level optionally log metadata for post-mortem |
 | **Mirage Mode** | Replay fake responses to mimic legitimate services (HTTP, TCP, etc.) |
 | **Tunnelcasting** | Dynamically proxy or redirect requests to real or fake backends |
 | **Traffic Introspection** | CLI tool to inspect, tail, and filter traffic in-flight |
 | **Programmable Rules** | Write rules in JavaScript/Lua/DSL to match, mutate, or mislead requests |
-| **Deception Hooks** | Trap automated scanners, bots, and pentesters — log behavior or redirect into bait endpoints |
+| **Deception Hooks** | Trap automated scanners, bots, and pentesters log behavior or redirect into bait endpoints |
 
 ## Use Cases
 
